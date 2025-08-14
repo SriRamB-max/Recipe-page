@@ -1,0 +1,190 @@
+@import url('https://fonts.googleapis.com/css2?family=Young+Serif&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+
+html {
+    font-size: 100%;
+    box-sizing: border-box;
+}
+
+*,
+*::after,
+*::before {
+    box-sizing: inherit;
+}
+
+body {
+    background-color: hsl(0, 0%, 100%);
+    color: hsl(30, 10%, 34%);
+    font-family: "Outfit", sans-serif;
+    font-size: 1rem;
+    font-weight: 400;
+}
+
+.omelette img {
+    height: 100%;
+    width: 100%;
+}
+
+.recipe {
+    padding: 1.5rem;
+}
+
+h1,
+h2,
+h3,
+h4 {
+    font-family: "Young Serif", serif;
+    font-weight: 400;
+}
+
+h1 {
+    font-size: 3rem;
+    color: hsl(24, 5%, 18%);
+}
+
+h2,
+h3,
+h4 {
+    font-size: 2rem;
+    color: hsl(14, 45%, 36%);
+}
+
+ol li::marker,
+ul li::marker {
+    color: hsl(14, 45%, 36%);
+}
+
+ol li,
+ul li {
+    padding-left: 0.75rem;
+    padding-bottom: 0.75rem;
+}
+
+.prep-time li::marker {
+    color: hsl(332, 51%, 32%);
+}
+
+.prep-time {
+    margin: 0;
+}
+
+.prep-time li {
+    padding-left: 0.75rem;
+    padding-bottom: 0.75rem;
+
+}
+
+.preparetime {
+    background-color: hsl(330, 100%, 98%);
+    border-radius: 0.5rem;
+}
+
+h5 {
+    color: hsl(332, 51%, 32%);
+    font-size: 1.5rem;
+    padding: 1rem;
+    margin: 0;
+}
+
+span {
+    color: hsl(24, 5%, 18%);
+    font-weight: 700;
+}
+
+.tdata-1,
+.tdata-2,
+.tdata-3,
+.tdata-4 {
+    color: hsl(14, 45%, 36%);
+}
+
+.tdata-1 {
+    padding-left: 2rem;
+}
+
+.tdata-2 {
+    padding-left: 3rem;
+}
+
+.tdata-3 {
+    padding-left: 2.4rem;
+}
+
+.tdata-4 {
+    padding-left: 4.2rem;
+}
+
+.td {
+    padding-left: 3rem;
+    color: hsl(30, 10%, 34%);
+}
+
+.tr {
+    width: 80%;
+    padding: 1rem 0;
+}
+
+.tr:not(:last-child) {
+    border-bottom: 2px solid hsl(30, 18%, 87%);
+}
+
+.table {
+    width: 100%;
+
+}
+
+@media (width >=33.1875em) {
+
+    .tdata-1 {
+        padding-left: 4rem;
+    }
+
+    .tdata-2 {
+        padding-left: 5rem;
+    }
+
+    .tdata-3 {
+        padding-left: 4.4rem;
+    }
+
+    .tdata-4 {
+        padding-left: 6.2rem;
+    }
+
+    .container {
+        width: 70%;
+        border-radius: 0.35rem;
+        background-color: hsl(0, 0%, 100%);
+        margin: 0 auto;
+    }
+
+    .omelette img{
+        border-radius: 0.35rem;
+    }
+
+    body {
+        background-color: hsl(30, 54%, 90%);
+    }
+}
+
+@media (width >=50em) {
+     .container {
+        width: 50%;
+    }
+
+    .tdata-1 {
+        padding-left: 6rem;
+    }
+
+    .tdata-2 {
+        padding-left: 7rem;
+    }
+
+    .tdata-3 {
+        padding-left: 6.4rem;
+    }
+
+    .tdata-4 {
+        padding-left: 8.2rem;
+    }
+}
